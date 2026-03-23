@@ -1,2 +1,2 @@
 # imsomarzo23IanAnderMunoz
-traqbajo para mañana de github
+trabajo para mañana de github
